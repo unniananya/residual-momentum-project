@@ -1,0 +1,18 @@
+
+Phase 5 Summary: Factor Regression and Alpha Analysis
+
+Main strategy:
+Residual_FF5_buffered, net of 10bps transaction costs.
+
+Performance:
+Net annualized return: 0.0181
+Net annualized volatility: 0.0774
+Net Sharpe: 0.2339
+Max drawdown: -0.1443
+Average turnover: 0.6452
+
+FF5 + Momentum alpha:
+Annualized alpha: 0.0201
+Newey-West alpha t-stat: 1.0217
+Regression R-squared: 0.0926
+Residual annualized volatility: 0.0736

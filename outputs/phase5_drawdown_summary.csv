@@ -1,0 +1,5 @@
+strategy,max_drawdown,max_drawdown_date
+Traditional_standard,-0.44333713636042327,2023-11-30
+Traditional_buffered,-0.38238014171682777,2023-06-30
+Residual_FF5_standard,-0.22052745476069902,2025-07-31
+Residual_FF5_buffered,-0.14428068940961047,2020-03-31

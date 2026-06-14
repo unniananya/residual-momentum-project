@@ -1,0 +1,2 @@
+start_date,end_date,n_original_tickers,n_tickers_with_price_data,n_tickers_after_filter,n_daily_observations,n_monthly_observations,traditional_momentum_sharpe,traditional_momentum_ann_return,traditional_momentum_ann_vol,traditional_momentum_max_drawdown
+2010-01-01,2026-06-05,503,503,461,4105,198,0.13378960425123382,0.018793899411468723,0.14047354065101367,-0.3908401500557164

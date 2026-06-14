@@ -1,0 +1,19 @@
+
+Phase 4 Summary: Buffered Rebalancing
+
+Best strategy by net Sharpe under 10bps transaction costs:
+Strategy: Residual_FF5_buffered
+Net annualized return: 0.0181
+Net annualized volatility: 0.0774
+Net Sharpe: 0.2339
+Net max drawdown: -0.1443
+Net hit rate: 0.4667
+Average monthly turnover: 0.6452
+Median monthly turnover: 0.6957
+Average monthly cost: 0.000645
+Average number of positions: 226.9
+
+FF5 Turnover Reduction:
+Standard FF5 average turnover: 1.1444
+Buffered FF5 average turnover: 0.6452
+Turnover reduction: 43.62%

@@ -1,0 +1,14 @@
+
+Phase 3 Summary
+
+Best strategy by net Sharpe under 10bps transaction costs:
+Strategy: Residual_FF5
+Portfolio version: equal_weight
+Net annualized return: 0.0152
+Net annualized volatility: 0.0894
+Net Sharpe: 0.1699
+Net max drawdown: -0.2205
+Average monthly turnover: 1.1444
+Average monthly cost: 0.001144
+Average absolute beta exposure: 0.119771
+Average absolute sector exposure: 0.062807

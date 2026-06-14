@@ -1,0 +1,30 @@
+
+Phase 6 Summary: Regime-Aware Allocation Overlay
+
+Main strategy:
+Residual_FF5_buffered, net of 10bps costs.
+
+Out-of-sample regime model setup:
+- Expanding-window training
+- Target: whether next-month strategy return is positive
+- Features: lagged market returns, momentum factor returns, volatility, cross-sectional dispersion, strategy state, and signal spread
+
+Always-invested benchmark:
+Annualized return: 0.0296
+Annualized volatility: 0.0845
+Sharpe: 0.3509
+Max drawdown: -0.1304
+
+Best regime overlay:
+Strategy: Always_Invested
+Annualized return: 0.0296
+Annualized volatility: 0.0845
+Sharpe: 0.3509
+Max drawdown: -0.1304
+Hit rate: 0.5278
+
+Classifier diagnostics:
+Logistic accuracy: 0.5596
+Logistic AUC: 0.5719
+Random Forest accuracy: 0.5321
+Random Forest AUC: 0.5978
